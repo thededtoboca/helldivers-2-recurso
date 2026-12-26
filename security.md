@@ -148,6 +148,6 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Helldivers 2 · Actualizado 2026-12-25 · Compartido bajo licencia MIT*
+*Helldivers 2 · Actualizado 2026-12-26 · Compartido bajo licencia MIT*
 
-<!-- updated 2026-12-25 -->
+<!-- updated 2026-12-26 -->
